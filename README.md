@@ -88,5 +88,15 @@ I'm Jose, a software engineer with 2+ years of experience building web apps and 
 ## GitHub Activity
 
 <p align="center">
-  <img src="profile/streak.svg" width="500" alt="Jose's GitHub contribution streak">
+  <img src="profile/languages.svg" width="420" alt="Most used languages by share of code in my public repositories">
+  <img src="profile/contributions.svg" width="420" alt="Monthly contributions, active days and busiest day over the last 365 days">
 </p>
+
+<sub>Language shares are based on bytes of code in my public repositories, excluding forks and this profile. Contributions reflect my public GitHub calendar. [How these stats are calculated](scripts/profile-stats.mjs)</sub>
+
+<details>
+  <summary>Contribution streak and all-time activity</summary>
+  <p align="center">
+    <img src="profile/streak.svg" width="500" alt="Jose's GitHub contribution streak">
+  </p>
+</details>
