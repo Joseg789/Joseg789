@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="216" viewBox="0 0 960 216" role="img" aria-label="Jose Sanchez, Full-Stack Software Engineer, Valencia, Spain">
+  <defs>
+    <linearGradient id="background" x2="1" y2=".3"><stop stop-color="#081424"/><stop offset="1" stop-color="#151a38"/></linearGradient>
+    <linearGradient id="wave"><stop stop-color="#21e7ef" stop-opacity="0"/><stop offset=".5" stop-color="#488dff" stop-opacity=".32"/><stop offset="1" stop-color="#9d54ff" stop-opacity=".15"/></linearGradient>
+    <clipPath id="frame"><rect width="960" height="216" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="216" fill="url(#background)"/>
+    <path d="M418 230 C 630 185 628 -80 1000 24" stroke="url(#wave)" stroke-width="1.2" fill="none"/>
+<path d="M429 230 C 630 177 628 -71 1000 33" stroke="url(#wave)" stroke-width="1.2" fill="none"/>
+<path d="M440 230 C 630 169 628 -62 1000 42" stroke="url(#wave)" stroke-width="1.2" fill="none"/>
+<path d="M451 230 C 630 161 628 -53 1000 51" stroke="url(#wave)" stroke-width="1.2" fill="none"/>
+<path d="M462 230 C 630 153 628 -44 1000 60" stroke="url(#wave)" stroke-width="1.2" fill="none"/>
+<path d="M473 230 C 630 145 628 -35 1000 69" stroke="url(#wave)" stroke-width="1.2" fill="none"/>
+<path d="M484 230 C 630 137 628 -26 1000 78" stroke="url(#wave)" stroke-width="1.2" fill="none"/>
+<path d="M495 230 C 630 129 628 -17 1000 87" stroke="url(#wave)" stroke-width="1.2" fill="none"/>
+<path d="M506 230 C 630 121 628 -8 1000 96" stroke="url(#wave)" stroke-width="1.2" fill="none"/>
+<path d="M517 230 C 630 113 628 1 1000 105" stroke="url(#wave)" stroke-width="1.2" fill="none"/>
+<path d="M528 230 C 630 105 628 10 1000 114" stroke="url(#wave)" stroke-width="1.2" fill="none"/>
+<path d="M539 230 C 630 97 628 19 1000 123" stroke="url(#wave)" stroke-width="1.2" fill="none"/>
+<path d="M550 230 C 630 89 628 28 1000 132" stroke="url(#wave)" stroke-width="1.2" fill="none"/>
+<path d="M561 230 C 630 81 628 37 1000 141" stroke="url(#wave)" stroke-width="1.2" fill="none"/>
+<path d="M572 230 C 630 73 628 46 1000 150" stroke="url(#wave)" stroke-width="1.2" fill="none"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="46" y="54" font-size="16" letter-spacing="3.2" font-weight="bold" fill="#53e4f6">VALENCIA, SPAIN</text>
+      <text x="43" y="121" font-weight="bold" font-size="63" letter-spacing="-2" fill="#f4f8ff">Jose Sanchez</text>
+      <text x="46" y="166" font-size="27" fill="#bfcee3">Full-Stack Software Engineer</text>
+    </g>
+    <svg x="691" y="32" width="206" height="150" xmlns="http://www.w3.org/2000/svg" viewBox="130 240 1030 750" fill="none">
+  <title>Jose Sanchez · JS</title>
+  <defs>
+    <linearGradient id="brand" gradientUnits="userSpaceOnUse" x1="310" y1="620" x2="1050" y2="780">
+      <stop stop-color="#00eef5"/>
+      <stop offset=".45" stop-color="#36baff"/>
+      <stop offset="1" stop-color="#a14aff"/>
+    </linearGradient>
+    <linearGradient id="arc">
+      <stop stop-color="#04eef4"/>
+      <stop offset="1" stop-color="#9853ff"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#arc)" d="M661 410C881 298 1140 260 1056 430L1046 430C1117 280 874 323 681 410Z"/>
+  <path fill="url(#arc)" d="M218 795C-37 1089 577 915 764 822L782 824C553 958 -38 1082 208 804Z"/>
+  <g fill="url(#brand)">
+    <path d="M402 417H729L505 794Q480 837 438 837H264C198 837 159 790 186 726L226 647H359L318 727H411Q429 727 439 708L534 517H346Z"/>
+    <path d="M1103 417H802Q760 417 733 460L637 619C637 650 658 669 691 669H881Q903 669 894 690L886 706Q876 727 858 727H576L508 837H893C941 837 980 807 998 768L1043 667C1065 615 1034 576 989 576H805Q781 576 792 551L801 532Q808 517 825 517H1049Z"/>
+  </g>
+  <path fill="#08eef5" d="M1092 261Q1099 302 1139 310Q1099 317 1092 358Q1085 317 1044 310Q1085 302 1092 261Z"/>
+</svg>
+  </g>
+</svg>
