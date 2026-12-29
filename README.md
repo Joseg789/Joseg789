@@ -1,52 +1,73 @@
-## Hi, I'm Jose! 👋
+# Hi, I'm Jose Sanchez 👋
 
-Software Engineer with 2+ years of experience building scalable web applications and APIs. Skilled in  Node.js, React,  Docker, and CI/CD. Experienced across healthcare, fintech, travel, and multimedia industries. Focused on driving team success, improving efficiency, and shipping high-quality software to production.
+**Full-stack software engineer based in Valencia, Spain.**
 
-### 🛠 &nbsp;Languages & Frameworks
+I have 2+ years of experience building web applications and APIs. I work mainly with React, TypeScript, Node.js and MongoDB. My recent projects help teams plan shifts, manage registrations and run live events.
 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![Nest JS](https://img.shields.io/badge/nestjs-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+[Portfolio](https://jgsanchez.es/) · [LinkedIn](https://www.linkedin.com/in/jose-sanchez-8a11b0314/) · [Email](mailto:joseg191.js@gmail.com)
 
-### 🪣 &nbsp;Databases & Caching
+## Top Projects
 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)&nbsp;
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)&nbsp;
+<table>
+  <tr>
+    <td width="32%"><a href="https://jgsanchez.es/#filadelfia-stage"><img src="https://jgsanchez.es/proyectos/filadelfia-stage.jpg" alt="Filadelfia Stage interactive stage layout with vocalists and instruments" width="300"></a></td>
+    <td>
+      <strong>Filadelfia Stage</strong> · Church service planning<br>
+      I built a PWA that lets musicians check their stage positions, transpose chords and follow a setlist offline. A singer who also plays an instrument appears in a single spot on the stage map.<br><br>
+      <code>React</code> <code>Express</code> <code>MongoDB Atlas</code> <code>AWS Amplify</code><br>
+      <a href="https://jgsanchez.es/#filadelfia-stage">Case study</a> · <a href="https://stage.jgsanchez.es/">App (sign-in required)</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%"><a href="https://jgsanchez.es/#esatur"><img src="https://jgsanchez.es/proyectos/esatur.jpg" alt="Workflow monthly shift calendar grouped by staff category" width="300"></a></td>
+    <td>
+      <strong>Workflow · Horarios</strong> · Staff scheduling<br>
+      I automated the first draft of a monthly rota. Managers can review daily coverage by role, check rest periods after a shift change and export the final schedule.<br><br>
+      <code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code><br>
+      <a href="https://jgsanchez.es/#esatur">Case study</a> · <a href="https://workflow-horarios.vercel.app/">App (sign-in required)</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%"><a href="https://myshp26jgsm.netlify.app/"><img src="https://jgsanchez.es/proyectos/my-shop.jpg" alt="My Shop fashion storefront and product collections" width="300"></a></td>
+    <td>
+      <strong>My Shop</strong> · Full-stack e-commerce<br>
+      I connected a searchable product catalog, cart and simulated checkout to a REST API. Store managers can update the catalog from a separate admin panel.<br><br>
+      <code>React</code> <code>Express</code> <code>MongoDB</code> <code>Swagger</code><br>
+      <a href="https://myshp26jgsm.netlify.app/">Live demo</a> · <a href="https://github.com/Joseg789/frontend-final-project">Frontend</a> · <a href="https://github.com/Joseg789/backend-final-project">Backend</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%"><a href="https://elitegoldenedition2026.netlify.app/"><img src="https://jgsanchez.es/proyectos/elite.jpg" alt="Elite Gold Edition 2026 gymnastics camp registration page" width="300"></a></td>
+    <td>
+      <strong>Elite Gold Edition 2026</strong> · Camp registration<br>
+      I built a public registration site for a rhythmic gymnastics camp and a dashboard where staff can review applications, assign groups and track payment status.<br><br>
+      <code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code><br>
+      <a href="https://jgsanchez.es/#elite">Case study</a> · <a href="https://elitegoldenedition2026.netlify.app/">Public site</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%"><a href="https://yvemove.netlify.app/"><img src="https://jgsanchez.es/proyectos/yvemove.jpg" alt="YVEMOVE physiotherapy services and appointment request" width="300"></a></td>
+    <td>
+      <strong>YVEMOVE</strong> · Physiotherapy website<br>
+      I designed a mobile booking flow that lets visitors explore treatments and request an initial assessment. The practitioner can follow up on enquiries from one place.<br><br>
+      <code>React</code> <code>JavaScript</code> <code>CSS</code> <code>Vite</code><br>
+      <a href="https://yvemove.netlify.app/">Live site</a> · <a href="https://github.com/Joseg789/YVEMOVE">Source code</a>
+    </td>
+  </tr>
+</table>
 
-### 🪣 &nbsp;ORM & ODM 
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
+[Explore more projects](https://jgsanchez.es/#projects) · [See how I built my portfolio in React and TypeScript](https://github.com/Joseg789/portafolio)
 
+## Tech Stack
 
-### ☁️ &nbsp;Cloud & DevOps
+| Area | Technologies |
+| --- | --- |
+| Frontend | React, Next.js, TypeScript, JavaScript, Tailwind CSS, Vite |
+| Backend | Node.js, Express, NestJS, REST APIs, OpenAPI |
+| Data | MongoDB, Mongoose, PostgreSQL, MySQL, Prisma |
+| Testing & delivery | Jest, Vitest, Postman, Git, Docker, GitHub Actions, AWS Amplify |
+| Development tools | Visual Studio Code, Jira, Claude Code |
 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+## GitHub Activity
 
-### 🧰 &nbsp;Tools
-
-![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude_Code-555?logo=claude)
-
-### ⚙️ &nbsp;GitHub Analytics
-
-<img src="profile/streak.svg">
-
-
-
-### 🤝🏻 &nbsp;Connect with Me
-
-[![Website](https://img.shields.io/badge/-website-3423A6?style=for-the-badge&&logo=Google-Chrome&logoColor=white)](https://jgsanchez.es)
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jose-sanchez-8a11b0314/)
-[![Email](https://img.shields.io/badge/email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joseg191.js@gmail.com)
-
-------
-
-Last Edited on: 29/12/2026
+![Jose's GitHub contribution streak](profile/streak.svg)
