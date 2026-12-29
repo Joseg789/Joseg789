@@ -37,8 +37,9 @@ Software Engineer with 2+ years of experience building scalable web applications
 
 ### ⚙️ &nbsp;GitHub Analytics
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Joseg789&theme=algolia&hide_border=true&mode=weekly)](https://git.io/streak-stats)
-![](https://github-readme-stats-eight-theta.vercel.app/api?username=sandofvega&show_icons=true&theme=algolia&include_all_commits=true&count_private=true&hide_border=true)
+<img src="profile/streak.svg">
+
+
 
 ### 🤝🏻 &nbsp;Connect with Me
 
@@ -48,4 +49,4 @@ Software Engineer with 2+ years of experience building scalable web applications
 
 ------
 
-Last Edited on: 08/11/2026
+Last Edited on: 29/12/2026
