@@ -42,7 +42,7 @@ Software Engineer with 2+ years of experience building scalable web applications
 
 ### 🤝🏻 &nbsp;Connect with Me
 
-[![Website](https://img.shields.io/badge/-website-3423A6?style=for-the-badge&&logo=Google-Chrome&logoColor=white)]()
+[![Website](https://img.shields.io/badge/-website-3423A6?style=for-the-badge&&logo=Google-Chrome&logoColor=white)](https://www.jgsanchez.es)
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jose-sanchez-8a11b0314/)
 [![Email](https://img.shields.io/badge/email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joseg191.js@gmail.com)
 
